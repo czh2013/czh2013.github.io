@@ -19,7 +19,8 @@ collections:
     extension: "md"
     fields:
       - { label: "内容", name: "body", widget: "richtext" }
-
+      
+ collections:
   # 集合 2：软件与工具（所有条目共用一个 JSON 文件）
    - name: "softwares"
     label: "软件与工具"
