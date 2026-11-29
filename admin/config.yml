@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+
+backend:
+  name: github
+  repo: czh2013/czh2013.github.io
+
+media_folder: "blog/post/image"
+public_folder: "/blog/post/image"
+
+backend:
+  name: github
+  repo: czh2013/czh2013.github.io
+  branch: main
+  #base_url: https://你的worker域名.workers.dev
+  auth_endpoint: /auth
+
+media_folder: "blog/post/image"
+public_folder: "/blog/post/image"
+
+collections:
+  # 集合 1：博客文章（每个条目一个文件）
+  - name: "posts"
+    label: "博客文章"
+    folder: "blog/post"
+    create: true
+    extension: "md"
+    fields:
+      - { label: "标题", name: "title", widget: "string" }
+      - { label: "日期", name: "date", widget: "datetime", type: "date" }
+      - { label: "摘要", name: "summary", widget: "text" }
+      - { label: "正文", name: "body", widget: "richtext" }
+
+  # 集合 2：软件与工具（所有条目共用一个 JSON 文件）
+  - name: "software"
+    label: "软件与工具"
+    file: "_data/software.json"   # 关键：用 file 而不是 folder
+    fields:
+      - label: "条目列表"
+        name: "items"
+        widget: "list"
+        fields:
+          - { label: "分类", name: "category", widget: "select", options: ["软件", "热门平台", "网页"] }
+          - { label: "名称", name: "name", widget: "string" }
+          - { label: "描述", name: "description", widget: "text" }
+          - label: "链接"
+            name: "links"
+            widget: "list"
+            field: { label: "URL", name: "url", widget: "string" }
