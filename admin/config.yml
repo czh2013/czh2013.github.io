@@ -20,20 +20,20 @@ collections:
     fields:
       - { label: "内容", name: "body", widget: "richtext" }
       
- collections:
+# collections:
   # 集合 2：软件与工具（所有条目共用一个 JSON 文件）
-   - name: "softwares"
-    label: "软件与工具"
-    file: "_data/software.json"   # 关键：用 file 而不是 folder
-    fields:
-      - label: "条目列表"
-        name: "items"
-        widget: "list"
-        fields:
-          - { label: "分类", name: "category", widget: "select", options: ["软件", "热门平台", "网页"] }
-          - { label: "名称", name: "name", widget: "string" }
-          - { label: "描述", name: "description", widget: "text" }
-          - label: "链接"
-            name: "links"
-            widget: "list"
-            field: { label: "URL", name: "url", widget: "string" }
+#   - name: "softwares"
+#    label: "软件与工具"
+#    file: "_data/software.json"   # 关键：用 file 而不是 folder
+#    fields:
+#     - label: "条目列表"
+#        name: "items"
+#        widget: "list"
+#        fields:
+#          - { label: "分类", name: "category", widget: "select", options: ["软件", "热门平台", "网页"] }
+#          - { label: "名称", name: "name", widget: "string" }
+#          - { label: "描述", name: "description", widget: "text" }
+#          - label: "链接"
+#            name: "links"
+#            widget: "list"
+#            field: { label: "URL", name: "url", widget: "string" }
