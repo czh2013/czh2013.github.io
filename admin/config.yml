@@ -3,13 +3,6 @@
 backend:
   name: github
   repo: czh2013/czh2013.github.io
-
-media_folder: "blog/post/image"
-public_folder: "/blog/post/image"
-
-backend:
-  name: github
-  repo: czh2013/czh2013.github.io
   branch: main
   #base_url: https://你的worker域名.workers.dev
   #auth_endpoint: /auth
